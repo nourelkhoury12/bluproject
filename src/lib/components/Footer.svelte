@@ -186,25 +186,25 @@
 					<div class="flex items-center gap-3">
 						<MapPinOutline class="h-6 w-6 text-[#5E9DF0]" />
 						<span class="text-gray-500">
-							45 Sunset Boulevard, Jakarta Selatan
+							Jounieh Lebanon, Phoenecia Street
 						</span>
 					</div>
 
 					<div class="hidden h-10 w-px bg-gray-300 lg:block"></div>
 
-					<div class="flex items-center gap-3">
+					<!-- <div class="flex items-center gap-3">
 						<EnvelopeSolid class="h-6 w-6 text-[#5E9DF0]" />
 						<span class="text-gray-500">
 							hello@bluproject.com
 						</span>
-					</div>
+					</div> -->
 
 					<div class="hidden h-10 w-px bg-gray-300 lg:block"></div>
 
 					<div class="flex items-center gap-3">
 						<PhoneOutline class="h-6 w-6 text-[#5E9DF0]" />
 						<span class="text-gray-500">
-							+230 1234 5678
+							++961 76 316 290
 						</span>
 					</div>
 
