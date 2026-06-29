@@ -1,0 +1,74 @@
+@import 'tailwindcss';
+
+:root {
+	
+	--color-primary: #5e9df0;
+	--color-dark: #232323;
+	--color-white: #ffffff;
+
+	--font-brand: 'Paytone One', sans-serif;
+	--font-ui: 'Inter', sans-serif;
+}
+
+.btn-primary {
+	font-family: var(--font-ui);
+	font-weight: 600;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	padding: 1rem 2rem;
+	border-radius: 0.75rem;
+	background-color: var(--color-dark);
+	color: var(--color-primary);
+	text-decoration: none;
+	transition: 0.3s ease;
+}
+
+.btn-primary:hover {
+	transform: translateY(-2px);
+}
+
+
+.btn-secondary {
+	font-family: var(--font-ui);
+	font-weight: 600;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	padding: 1rem 2rem;
+	border-radius: 0.75rem;
+	border: 1px solid var(--color-dark);
+	background: transparent;
+	color: var(--color-dark);
+	text-decoration: none;
+	transition: 0.3s ease;
+}
+
+.btn-secondary:hover {
+	transform: translateY(-2px);
+}
+
+.badge {
+	font-family: var(--font-brand);
+	font-weight: 500;
+
+	display: inline-flex;
+	align-items: center;
+	gap: 0.5rem;
+
+	padding: 0.75rem 1.25rem;
+
+	border-radius: 9999px;
+
+	background-color: var(--color-dark);
+	color: var(--color-white);
+}
+
+.badge-dot {
+	width: 0.5rem;
+	height: 0.5rem;
+
+	border-radius: 9999px;
+
+	background-color: var(--color-primary);
+} 
