@@ -204,7 +204,7 @@
 					<div class="flex items-center gap-3">
 						<PhoneOutline class="h-6 w-6 text-[#5E9DF0]" />
 						<span class="text-gray-500">
-							++961 76 316 290
+							+961 76 316 290
 						</span>
 					</div>
 
