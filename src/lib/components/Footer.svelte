@@ -33,19 +33,9 @@
 			url: 'https://instagram.com/yourpage'
 		},
 		{
-			name: 'Facebook',
-			icon: FacebookSolid,
-			url: 'https://facebook.com/yourpage'
-		},
-		{
 			name: 'LinkedIn',
 			icon: LinkedinSolid,
 			url: 'https://linkedin.com/company/yourpage'
-		},
-		{
-			name: 'WhatsApp',
-			icon: WhatsappSolid,
-			url: 'https://wa.me/your-number'
 		}
 	];
 </script>
@@ -86,7 +76,7 @@
 			</div>
 
 			<!-- Company -->
-			<div>
+			<!-- <div>
 				<h3 class="mb-6 text-lg font-semibold text-gray-900">
 					Company
 				</h3>
@@ -103,7 +93,7 @@
 						</li>
 					{/each}
 				</ul>
-			</div>
+			</div> -->
 
 			<!-- Services -->
 			<div>
@@ -190,7 +180,7 @@
 						</span>
 					</div>
 
-					<div class="hidden h-10 w-px bg-gray-300 lg:block"></div>
+					<!-- <div class="hidden h-10 w-px bg-gray-300 lg:block"></div> -->
 
 					<!-- <div class="flex items-center gap-3">
 						<EnvelopeSolid class="h-6 w-6 text-[#5E9DF0]" />
