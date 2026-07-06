@@ -10,7 +10,9 @@
 
 
 <Navbar/>
-<Hero />
+<section id="home" class="scroll-mt-24">
+    <Hero />
+</section>
 <section id="about" class="scroll-mt-24">
     <About/>
 </section>
