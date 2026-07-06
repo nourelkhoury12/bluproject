@@ -11,10 +11,11 @@
 	};
 
 	const navItems: NavItem[] = [
-		{ label: 'Home', href: '/' },
-		{ label: 'About', href: '/about'},
-		{ label: 'Services', href: '/services' },
-		{ label: 'Project', href: '/projects' },
+		{ label: 'Home', href: '#home' },
+		{ label: 'About', href: '#about' },
+		{ label: 'Services', href: '#services' },
+		{ label: 'Choose Us', href: '#us' },
+		{ label: 'Contact Us', href: '#contact' }
 	];
 </script>
 

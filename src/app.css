@@ -10,6 +10,12 @@
 	--font-ui: 'Inter', sans-serif;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+section {
+    scroll-margin-top: 100px;
+}
 .btn-primary {
 	font-family: var(--font-ui);
 	font-weight: 600;

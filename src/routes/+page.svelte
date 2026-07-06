@@ -11,8 +11,16 @@
 
 <Navbar/>
 <Hero />
-<About/>
-<Services />
-<ChooseUs />
-<Contact />
+<section id="about" class="scroll-mt-24">
+    <About/>
+</section>
+<section id="services" class="scroll-mt-24">
+    <Services />
+</section>
+<section id="us" class="scroll-mt-24">
+    <ChooseUs />
+</section>
+<section id="contact" class="scroll-mt-24">
+    <Contact />
+</section>
 <Footer />
